@@ -47,4 +47,4 @@
 ### 📫 Contacto
 
 - 📧 [Gmail](mailto:minoldonico@gmail.com)
-- 💼 [LinkedIn](TU_LINK_DE_LINKEDIN_ACA)
+- 💼 [LinkedIn](www.linkedin.com/in/nicolas-minoldo-4412362b9)
